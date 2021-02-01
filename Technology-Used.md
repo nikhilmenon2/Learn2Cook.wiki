@@ -1,9 +1,9 @@
-##FrontEnd
-*React
-*React Select (https://react-select.com/home)
-*Chakra Component Library (https://chakra-ui.com/)
+## FrontEnd
+* React
+* React Select (https://react-select.com/home)
+* Chakra Component Library (https://chakra-ui.com/)
 
-##BackEnd
-Python
-PostgresSQL
-FlaskSQLAlchemy
+## BackEnd
+* Python
+* PostgresSQL
+* FlaskSQLAlchemy
