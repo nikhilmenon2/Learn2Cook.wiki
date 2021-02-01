@@ -19,5 +19,6 @@
 1. Each recipe has an associated video
 2. Users can edit their posted reviews
 3. Ability to create new tags/cuisines
+4. Make A Working Tag system
 
 
