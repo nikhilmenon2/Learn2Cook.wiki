@@ -1,4 +1,4 @@
-##Welcome to the Learn2Cook wiki!
+## Welcome to the Learn2Cook wiki!
 
 Here you'll find documentation on:
 
