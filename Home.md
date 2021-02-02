@@ -2,7 +2,7 @@
 
 Here you'll find documentation on:
 
-#[Data Base Schema](https://github.com/nikhilmenon2/Learn2Cook/wiki/Database-Schema)
+## [Data Base Schema](https://github.com/nikhilmenon2/Learn2Cook/wiki/Database-Schema)
 
 #[MVP](https://github.com/nikhilmenon2/Learn2Cook/wiki/MVP)
 
