@@ -16,6 +16,7 @@
 * Edit Recipe = PUT /api/recipes/:id
 * Retrieve All Recipe Reviews - GET /api/recipes/:recipeId/reviews
 * Retrieve Single Recipe Review - GET /api/recipes/:recipeId/reviews/:reviewId
+* Retrieve All Recipe Ingredients - GET /api/recipes/:recipeId/ingredients
 
 
 
