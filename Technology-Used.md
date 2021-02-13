@@ -1,7 +1,7 @@
 ## Front End
 * React
-* React Select (https://react-select.com/home)
 * Chakra Component Library (https://chakra-ui.com/)
+* React Elastic Carousel (https://www.npmjs.com/package/react-elastic-carousel)
 
 ## Back End
 * Python
