@@ -1,5 +1,7 @@
 ## Front End
+* [JavaScript](https://www.javascript.com/)
 * [React](https://reactjs.org/)
+* [Redux](https://redux.js.org/)
 * [Chakra Component Library](https://chakra-ui.com/)
 * [React Elastic Carousel](https://www.npmjs.com/package/react-elastic-carousel)
 
