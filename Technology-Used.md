@@ -1,9 +1,10 @@
 ## Front End
-* React
-* Chakra Component Library (https://chakra-ui.com/)
-* React Elastic Carousel (https://www.npmjs.com/package/react-elastic-carousel)
+* [React](https://reactjs.org/)
+* [Chakra Component Library](https://chakra-ui.com/)
+* [React Elastic Carousel](https://www.npmjs.com/package/react-elastic-carousel)
 
 ## Back End
-* Python
-* PostgresSQL
-* FlaskSQLAlchemy
+* [Python](https://www.python.org/)
+* [PostgresSQL](https://www.postgresql.org/)
+* [Flask](https://flask.palletsprojects.com/en/1.1.x/)
+* [SQLAlchemy](https://www.sqlalchemy.org/)
